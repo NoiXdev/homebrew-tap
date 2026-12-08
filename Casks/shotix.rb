@@ -1,10 +1,15 @@
-# Cask for NoiXdev/homebrew-tap.
-# Placeholder version and checksum: the first real Shotix release replaces both.
+# Cask for NoiXdev/homebrew-tap. Bumped by Shotix's release workflow, which
+# dispatches bump.yml with the checksum of the DMG it just uploaded.
 cask "shotix" do
+  # Placeholders until the first release; bump.yml rewrites both. Its edit
+  # only matches a quoted checksum string, so the placeholder is 64 zeros in
+  # quotes: the symbol `:no_check` would be left alone and fail the bump.
+  # Merge this cask right before the first release is dispatched.
   version "0.1.0"
-  sha256 :no_check
+  sha256 "0000000000000000000000000000000000000000000000000000000000000000"
 
-  url "https://github.com/NoiXdev/shotix/releases/download/v#{version}/Shotix_#{version}_universal.dmg"
+  url "https://github.com/NoiXdev/shotix/releases/download/v#{version}/Shotix_#{version}_universal.dmg",
+      verified: "github.com/NoiXdev/shotix/"
   name "Shotix"
   desc "Full-page website screenshots at several sizes, light and dark"
   homepage "https://www.noix.dev/projekte/shotix"
