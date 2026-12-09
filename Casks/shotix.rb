@@ -5,8 +5,8 @@ cask "shotix" do
   # only matches a quoted checksum string, so the placeholder is 64 zeros in
   # quotes: the symbol `:no_check` would be left alone and fail the bump.
   # Merge this cask right before the first release is dispatched.
-  version "0.1.0"
-  sha256 "0000000000000000000000000000000000000000000000000000000000000000"
+  version "1.0.0"
+  sha256 "5d210208967fd6cac6ee5ac4234bb5a64566dfaa31fd55f2f31dc344d8824258"
 
   url "https://github.com/NoiXdev/shotix/releases/download/v#{version}/Shotix_#{version}_universal.dmg",
       verified: "github.com/NoiXdev/shotix/"
