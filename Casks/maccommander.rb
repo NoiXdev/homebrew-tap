@@ -4,8 +4,8 @@
 # Casks carry a `version` and interpolate it into the url — the opposite of a
 # formula. See SETUP.md.
 cask "maccommander" do
-  version "0.2.1"
-  sha256 "240bc31abbc593a351576a2b146c81ec511fd64e036c275ad8f81f83dac14cf9"
+  version "0.3.0"
+  sha256 "1b1b12275d9eddee5e58ffdfe03a06872785ae8cc88d4c4b7a8e7ffe7a8d497e"
 
   url "https://github.com/NoiXdev/mac-commander/releases/download/v#{version}/MacCommander-#{version}.dmg"
   name "MacCommander"
